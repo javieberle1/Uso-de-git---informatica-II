@@ -9,10 +9,10 @@ int main(int argc, char *argv[])
         return 1;
     }
 
-    // Convertimos los argumentos de texto a numéricos y los multiplicamos
-    double producto = atof(argv[1]) * atof(argv[2]);
+    // Convertimos los argumentos de texto a numéricos y los restamos
+    double resta = atof(argv[1]) - atof(argv[2]);
 
-    printf("Resultado del producto: %lf\n", producto);
+    printf("Resultado de la resta: %lf\n", resta);
 
     return 0;
 }
